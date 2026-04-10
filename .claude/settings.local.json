@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/haradeeppuneti/GDG_Hackathon status --short)",
+      "Bash(npx skills:*)",
+      "Bash(ls:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{time_total}s\" http://localhost:3000)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)",
+      "Bash(npx tsc:*)",
+      "Bash(gh pr create --title 'feat: complete MVP storefront, farmer auth, and dashboard' --body ':*)",
+      "Bash(stripe --version)",
+      "Bash(git commit:*)",
+      "Bash(gh pr create --title 'feat: wire dashboard, settings, inventory, and checkout to real data' --body ':*)",
+      "Bash(npm install:*)",
+      "Bash(find /Users/haradeeppuneti/GDG_Hackathon/green-market/src/app/\\\\\\(storefront\\\\\\)/order* -type f)",
+      "Bash(find /Users/haradeeppuneti/GDG_Hackathon/green-market/src/app/vendor -type f \\\\\\( -name \"*.ts\" -o -name \"*.tsx\" \\\\\\) -exec sed -i '' 's|/farmer/|/vendor/|g' {} +)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(sed -i '' 's/{item\\\\.badge > 0 && \\(/{\\(item.badge ?? 0\\) > 0 \\\\&\\\\& \\(/g' \"/Users/haradeeppuneti/GDG_Hackathon/green-market/src/app/\\(site-admin\\)/layout.tsx\")",
+      "Bash(sed -i '' 's/{item\\\\.badge}/{ item.badge ?? 0 }/g' \"/Users/haradeeppuneti/GDG_Hackathon/green-market/src/app/\\(site-admin\\)/layout.tsx\")",
+      "Bash(echo \"EXIT:$?\")"
+    ]
+  }
+}
